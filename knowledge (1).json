@@ -1,0 +1,343 @@
+{
+  "general_notice": "Contenido educativo sujeto a validación por profesionales de salud y normativa MINSA vigente.",
+  "faqs": [
+    {
+      "id": "que-es",
+      "category": "Información general",
+      "q": "¿Qué es el dengue?",
+      "a": "Es una enfermedad viral transmitida principalmente por la picadura de mosquitos Aedes infectados. No se transmite normalmente de persona a persona por contacto cotidiano.",
+      "keywords": [
+        "que es el dengue",
+        "que es dengue",
+        "que significa",
+        "en que consiste",
+        "definicion",
+        "de que trata"
+      ]
+    },
+    {
+      "id": "sintomas",
+      "category": "Información sobre síntomas",
+      "q": "¿Cuáles son los síntomas frecuentes?",
+      "a": "Puede producir fiebre, dolor de cabeza, dolor detrás de los ojos, dolores musculares o articulares, náuseas y sarpullido. Estos síntomas no confirman por sí solos dengue: también pueden aparecer en otras enfermedades.",
+      "keywords": [
+        "sintoma",
+        "como se manifiesta",
+        "como saber si",
+        "como se si",
+        "malestares",
+        "molestias del dengue"
+      ]
+    },
+    {
+      "id": "alarma",
+      "category": "Signos de alarma",
+      "q": "¿Cuáles son los signos de alarma?",
+      "a": "Dolor abdominal intenso y continuo, vómitos persistentes, sangrado (nariz, encías, vómito o heces), somnolencia o irritabilidad marcada, desmayo, dificultad para respirar, piel o manos y pies fríos, o debilidad intensa. Requieren atención médica urgente: no esperes, acude de inmediato a emergencia.",
+      "keywords": [
+        "signos de alarma",
+        "senales de alarma",
+        "sintomas de alarma",
+        "alarma",
+        "emergencia",
+        "urgencia",
+        "gravedad",
+        "dengue grave",
+        "complicacion",
+        "complicaciones",
+        "peligro"
+      ]
+    },
+    {
+      "id": "prevencion",
+      "category": "Prevención",
+      "q": "¿Cómo prevenir el dengue?",
+      "a": "Elimina los recipientes que acumulen agua, tapa los depósitos, cambia y lava regularmente los recipientes de agua, desecha los objetos en desuso y utiliza medidas de protección contra las picaduras. Revisa también patios, techos y áreas comunes. La prevención es una tarea de toda la familia y la comunidad.",
+      "keywords": [
+        "prevenir",
+        "prevencion",
+        "prevenga",
+        "evitar el dengue",
+        "evitar dengue",
+        "como evito",
+        "como evitar",
+        "protegerme",
+        "protegernos",
+        "combatir",
+        "controlar el dengue",
+        "que hago para que no"
+      ]
+    },
+    {
+      "id": "agua",
+      "category": "Prevención",
+      "q": "¿Qué hago con el agua almacenada y los recipientes?",
+      "a": "Mantén tapados los depósitos de agua (baldes, cilindros, tanques), lávalos y cepíllalos regularmente, cambia el agua de floreros y bebederos de mascotas, voltea los recipientes que no uses y desecha llantas, botellas y latas donde se acumule agua. El mosquito deposita sus huevos en agua estancada, incluso en pequeñas cantidades.",
+      "keywords": [
+        "agua almacenada",
+        "almacenar agua",
+        "almaceno agua",
+        "recipiente",
+        "deposito",
+        "cilindro",
+        "tanque",
+        "balde",
+        "florero",
+        "llanta",
+        "criadero",
+        "criaderos",
+        "huevos",
+        "larva",
+        "larvas",
+        "agua estancada",
+        "agua empozada",
+        "charco"
+      ]
+    },
+    {
+      "id": "picaduras",
+      "category": "Prevención",
+      "q": "¿Cómo protegerme de las picaduras?",
+      "a": "Usa ropa que cubra brazos y piernas, repelente siguiendo las indicaciones de la etiqueta, y mosquiteros o mallas en puertas y ventanas. Presta especial atención durante el día, cuando el mosquito suele picar. Si hay un enfermo en casa, protégelo también con mosquitero para evitar que los mosquitos se infecten y transmitan la enfermedad a otras personas.",
+      "keywords": [
+        "repelente",
+        "picadura",
+        "picaduras",
+        "picar",
+        "pica",
+        "mosquitero",
+        "manga larga",
+        "angeo",
+        "malla",
+        "protegerme de"
+      ]
+    },
+    {
+      "id": "transmision",
+      "category": "Transmisión",
+      "q": "¿Cómo se transmite el dengue?",
+      "a": "Se transmite por la picadura de mosquitos Aedes infectados. No se transmite normalmente por tocar, abrazar o compartir objetos con una persona enferma. Si una persona enferma es picada por un mosquito, este puede infectarse y transmitir el virus a otras personas; por eso es importante protegerla de las picaduras.",
+      "keywords": [
+        "transmit",
+        "transmision",
+        "contagi",
+        "se pega",
+        "se transmite",
+        "se pasa",
+        "de persona a persona",
+        "como se adquiere",
+        "como se agarra",
+        "como se contrae"
+      ]
+    },
+    {
+      "id": "mosquito",
+      "category": "Transmisión",
+      "q": "¿Cómo es el mosquito que transmite el dengue?",
+      "a": "Es el mosquito Aedes (conocido como Aedes aegypti), que vive cerca de las viviendas y se reproduce en agua limpia estancada, dentro y alrededor de la casa. Suele picar principalmente durante el día.",
+      "keywords": [
+        "zancudo",
+        "mosquito",
+        "aedes",
+        "aegypti",
+        "cuando pica",
+        "donde vive",
+        "como es el mosquito"
+      ]
+    },
+    {
+      "id": "fiebre",
+      "category": "Síntomas reportados",
+      "q": "¿Qué hacer si tengo fiebre?",
+      "a": "Busca evaluación por un profesional de salud, mantente hidratado y evita automedicarte. No uses aspirina ni antiinflamatorios como ibuprofeno ante sospecha de dengue, salvo indicación médica. Si aparece cualquier signo de alarma, acude de inmediato a emergencia.",
+      "keywords": [
+        "fiebre",
+        "calentura",
+        "temperatura alta",
+        "febril",
+        "me siento caliente"
+      ]
+    },
+    {
+      "id": "medicamentos",
+      "category": "Medicamentos",
+      "q": "¿Puedo tomar medicamentos?",
+      "a": "No uses aspirina, ibuprofeno, diclofenaco, naproxeno ni otros antiinflamatorios ante sospecha de dengue, salvo indicación expresa de un profesional de salud, porque pueden aumentar el riesgo de sangrado. Los antibióticos no sirven contra el dengue porque es una enfermedad viral. El medicamento para bajar la fiebre y su dosis deben ser indicados por un profesional de salud: este chat no indica dosis ni recomienda tratamientos.",
+      "keywords": [
+        "paracetamol",
+        "ibuprofeno",
+        "aspirina",
+        "diclofenaco",
+        "naproxeno",
+        "medicamento",
+        "medicina",
+        "pastilla",
+        "tableta",
+        "jarabe",
+        "automedic",
+        "antiinflamatorio",
+        "analgesico",
+        "antibiotico",
+        "dosis",
+        "inyeccion",
+        "que puedo tomar",
+        "que tomo",
+        "que me tomo"
+      ]
+    },
+    {
+      "id": "hidratacion",
+      "category": "Cuidados en casa",
+      "q": "¿Cómo debo hidratarme?",
+      "a": "Toma líquidos con frecuencia (agua, caldos, sopas, jugos naturales), en pequeños sorbos si tienes náuseas. Si no logras retener líquidos, tienes vómitos persistentes u orinas muy poco, acude de inmediato a un establecimiento de salud.",
+      "keywords": [
+        "hidrat",
+        "liquido",
+        "suero",
+        "tomar agua",
+        "beber",
+        "deshidrat",
+        "mucha sed",
+        "que debo comer",
+        "alimentacion",
+        "comida"
+      ]
+    },
+    {
+      "id": "cuando-acudir",
+      "category": "Dónde y cuándo acudir",
+      "q": "¿Cuándo y dónde debo acudir a atención?",
+      "a": "Si tienes fiebre y vives o estuviste en una zona con transmisión de dengue, acude a un establecimiento de salud para evaluación, sin esperar a que empeore. Ante cualquier signo de alarma, acude de inmediato a emergencia. Para orientación puedes comunicarte con la Línea 113 Salud del MINSA.",
+      "keywords": [
+        "cuando acudir",
+        "cuando debo ir",
+        "cuando ir",
+        "cuando consultar",
+        "cuando llevar",
+        "donde acudir",
+        "donde atender",
+        "donde me atiendo",
+        "donde ir",
+        "hospital",
+        "posta",
+        "centro de salud",
+        "establecimiento",
+        "113",
+        "linea de salud",
+        "llamar",
+        "donde debo acudir",
+        "donde puedo acudir",
+        "donde debo ir",
+        "donde puedo ir",
+        "a donde ir",
+        "adonde ir",
+        "donde me atienden",
+        "acudir"
+      ]
+    },
+    {
+      "id": "embarazo",
+      "category": "Grupos de especial cuidado",
+      "q": "¿Qué pasa si estoy embarazada?",
+      "a": "Las personas gestantes con fiebre o sospecha de dengue deben ser evaluadas por un profesional de salud el mismo día, sin esperar. No te automediques. Ante cualquier signo de alarma, acude de inmediato a emergencia.",
+      "keywords": [
+        "embaraz",
+        "gestante",
+        "gestacion",
+        "gestando",
+        "espero un bebe"
+      ]
+    },
+    {
+      "id": "ninos-adultos",
+      "category": "Grupos de especial cuidado",
+      "q": "¿Qué hacer si el afectado es un niño, un bebé o un adulto mayor?",
+      "a": "Los menores de 1 año, las personas de 60 años a más y quienes tienen enfermedades crónicas (como diabetes, hipertensión, enfermedad renal o cardíaca) necesitan evaluación prioritaria por un profesional de salud. En niños, vigila especialmente la irritabilidad intensa, la somnolencia y si no tolera líquidos, y acude de inmediato si aparecen.",
+      "keywords": [
+        "bebe",
+        "nino",
+        "nina",
+        "hijo",
+        "hija",
+        "menor de edad",
+        "recien nacido",
+        "lactante",
+        "adulto mayor",
+        "anciano",
+        "abuelo",
+        "abuela",
+        "mayor de 60",
+        "diabet",
+        "hipertens",
+        "enfermedad cronica",
+        "pediatr"
+      ]
+    },
+    {
+      "id": "diagnostico",
+      "category": "Información general",
+      "q": "¿Cómo se confirma el dengue?",
+      "a": "No es posible confirmar ni descartar dengue por un chat ni solo por los síntomas. Un profesional de salud evalúa el caso y decide si se necesitan exámenes de laboratorio. Acude a un establecimiento de salud para tu evaluación.",
+      "keywords": [
+        "prueba",
+        "examen",
+        "analisis",
+        "diagnostic",
+        "confirmar",
+        "confirma",
+        "laboratorio",
+        "plaqueta",
+        "descartar",
+        "test",
+        "creo que tengo dengue"
+      ]
+    },
+    {
+      "id": "baja-fiebre",
+      "category": "Signos de alarma",
+      "q": "¿Qué pasa cuando baja la fiebre?",
+      "a": "Que la fiebre baje no siempre significa que la persona se esté recuperando. Los signos de alarma suelen aparecer justo en esos días, cuando la fiebre desciende, por eso es importante seguir vigilando: dolor abdominal intenso, vómitos persistentes, sangrado, somnolencia o irritabilidad, dificultad para respirar o debilidad intensa. Si aparece alguno, acude de inmediato a emergencia.",
+      "keywords": [
+        "baja la fiebre",
+        "bajo la fiebre",
+        "ya no tiene fiebre",
+        "ya no tengo fiebre",
+        "fiebre desaparece",
+        "se quito la fiebre",
+        "fase critica",
+        "cuanto dura",
+        "cuantos dias dura",
+        "duracion",
+        "evolucion",
+        "sin fiebre"
+      ]
+    },
+    {
+      "id": "vacuna",
+      "category": "Información general",
+      "q": "¿Existe vacuna contra el dengue?",
+      "a": "La disponibilidad de vacunas y quiénes pueden recibirlas dependen de las estrategias vigentes del MINSA. Consulta en tu establecimiento de salud o en los canales oficiales del MINSA. Aunque exista vacunación, las medidas de prevención contra el mosquito siguen siendo necesarias.",
+      "keywords": [
+        "vacuna",
+        "vacunar",
+        "vacunacion",
+        "vacunado",
+        "inmuniz"
+      ]
+    },
+    {
+      "id": "fumigacion",
+      "category": "Prevención",
+      "q": "¿Qué es la fumigación y por qué debo permitirla?",
+      "a": "Las acciones de control del mosquito (como la inspección de viviendas y la fumigación o nebulización) las coordina el personal de salud de tu jurisdicción. Permite el ingreso del personal a tu vivienda y sigue sus indicaciones: eliminar los criaderos dentro y fuera de casa sigue siendo lo más importante.",
+      "keywords": [
+        "fumig",
+        "nebuliz",
+        "inspeccion",
+        "brigada",
+        "visita de salud",
+        "rociar"
+      ]
+    }
+  ]
+}
